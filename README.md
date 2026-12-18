@@ -89,6 +89,9 @@ python Tools/verify_project.py
 
 ## 打包分发（给别人玩）
 
+- 仓库：<https://github.com/saber14971-lang/EchoCardbox>
+- 可玩包下载：<https://github.com/saber14971-lang/EchoCardbox/releases/tag/v1.0.0>（`EchoCardbox_Windows.zip`，解压双击 `Windows/EchoCardbox.exe`）
+
 无需对方安装 Unity。先关闭已打开的 Unity Editor（同一工程不能被两个实例占用），再批处理构建：
 
 ```powershell
